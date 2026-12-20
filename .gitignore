@@ -10,3 +10,4 @@ build/
 
 # Material de consulta local, no se versiona
 .referencias/
+.taller/archivo/

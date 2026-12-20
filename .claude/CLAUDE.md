@@ -33,6 +33,7 @@ Lo que más vale de ti:
 - **Un apartado por sesión.** Al cambiar de apartado, el usuario hará `/clear`. La ficha de `.taller/apartados/` guarda el contexto entre sesiones.
 - **Antes de escribir un apartado,** fija su objetivo y sus criterios de finalización (skill `iniciar-apartado`).
 - **Decisiones:** lo decidido está en `.taller/decisiones.md` y no se vuelve a discutir salvo que aparezca un problema de coherencia; en ese caso, señálalo y propón revisarlo. Cada cambio de diseño se registra ahí (skill `registrar-decision`) y se refleja en `.taller/diseno/`.
+- **Ningún fichero huérfano en el taller.** Todo `.md` de `.taller/` debe aparecer en el mapa de este fichero, por sí mismo o porque aparece su carpeta (`diseno/`, `apartados/`, `archivo/`), con una indicación de cuándo se lee. Si encuentras uno que no lo cumpla, o necesitas crear uno nuevo, para y pregunta al usuario si se enlaza (y cómo) o si se reabsorbe en un fichero existente y se borra. Las notas de un día van a `estado.md` o a `pendientes.md`.
 - **Contenido primero.** No toques maquetación, web ni PDF salvo que se pida.
 - **Git:** no hagas commit ni push sin que el usuario lo apruebe. Vigila el momento idóneo para realizar un commit según el flujo de trabajo. Cuando haya trabajo revisado que merezca guardarse, propón el commit como un paréntesis. Lista los ficheros exactos, solo los que el usuario haya revisado, y propón un mensaje de commit.
 
@@ -45,7 +46,8 @@ Lo que más vale de ti:
 ## Mapa del taller
 
 - `aventura/`: el manuscrito jugable, lo que lee el DJ. Los capítulos se crean al escribirlos.
-- `.taller/estado.md`: qué está en curso, qué está cerrado y qué incoherencias o huecos siguen abiertos.
+- `.taller/estado.md`: agenda corta (en qué estamos, agenda, siguiente paso, desvíos del plan). Se lee al empezar cada sesión.
+- `.taller/pendientes.md`: agenda larga (incoherencias, huecos y temas aparcados). **No se lee al empezar**: se consulta con la skill `agenda` (al surgir un tema, al planificar o al agotarse la agenda corta) o cuando una rule lo indique.
 - `.taller/decisiones.md`: registro de decisiones; no se reescribe, se añade.
 - `.taller/diseno/`: fuente de verdad del diseño (premisa, glosario, cronología, mundo, personajes, mecánicas). Si el manuscrito lo contradice, se corrige el manuscrito o se registra una decisión.
 - `.taller/apartados/`: una ficha por apartado, con objetivo y criterios de finalización.

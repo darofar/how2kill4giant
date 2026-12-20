@@ -9,8 +9,8 @@ Configurando el workspace de Claude: `CLAUDE.md`, agendas y forma de trabajar. T
 ## Agenda
 
 1. ✅ Tu papel.
-2. "Cómo conversamos" como skill reutilizable.
-3. "Cómo trabajamos" como skill reutilizable.
+2. ✅ "Cómo conversamos" como skill reutilizable: se queda en el repo por ahora (P25).
+3. ✅ "Cómo trabajamos" como skill reutilizable: se queda en el repo por ahora (P26).
 4. ✅ Terminología (glosario en tres secciones, regla de no colisión; el nombre de PE se decide en P01).
 5. ✅ Limpiar las referencias.
 6. ✅ Modo foco.
@@ -20,7 +20,7 @@ Configurando el workspace de Claude: `CLAUDE.md`, agendas y forma de trabajar. T
 
 ## Siguiente paso
 
-Elegir el siguiente tema de la agenda (2, 3 u 8).
+Solo queda el tema 8, que espera al material. Abrir frentes nuevos desde `pendientes.md` con la skill `agenda`; candidato natural: revisar la premisa y el glosario (P17).
 
 ## Desvíos del plan
 

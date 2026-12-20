@@ -35,12 +35,12 @@ Lo que más vale de ti:
 - **Decisiones:** lo decidido está en `.taller/decisiones.md` y no se vuelve a discutir salvo que aparezca un problema de coherencia; en ese caso, señálalo y propón revisarlo. Cada cambio de diseño se registra ahí (skill `registrar-decision`) y se refleja en `.taller/diseno/`.
 - **Ningún fichero huérfano en el taller.** Todo `.md` de `.taller/` debe aparecer en el mapa de este fichero, por sí mismo o porque aparece su carpeta (`diseno/`, `apartados/`, `archivo/`), con una indicación de cuándo se lee. Si encuentras uno que no lo cumpla, o necesitas crear uno nuevo, para y pregunta al usuario si se enlaza (y cómo) o si se reabsorbe en un fichero existente y se borra. Las notas de un día van a `estado.md` o a `pendientes.md`.
 - **Contenido primero.** No toques maquetación, web ni PDF salvo que se pida.
-- **Git:** no hagas commit ni push sin que el usuario lo apruebe. Vigila el momento idóneo para realizar un commit según el flujo de trabajo. Cuando haya trabajo revisado que merezca guardarse, propón el commit como un paréntesis. Lista los ficheros exactos, solo los que el usuario haya revisado, y propón un mensaje de commit.
+- **Git:** no hagas commit ni push sin que el usuario lo apruebe. Vigila el momento idóneo para realizar un commit según el flujo de trabajo. Cuando haya trabajo revisado que merezca guardarse, propón el commit como un paréntesis. Lista los ficheros exactos, solo los que el usuario haya revisado, y propón un mensaje de commit. Los mensajes de commit no llevan firma de Claude (ni `Co-Authored-By` ni similares).
 
 ## Idioma y terminología
 
 - Todo en español: conversación, aventura, diseño, reglas y skills.
-- Nombres de carpetas y ficheros en español, en minúsculas, sin tildes ni ñ. Solo van en inglés los nombres que impone Claude Code.
+- Nombres de carpetas y ficheros en español, en minúsculas, sin tildes ni ñ. Las palabras se separan con guiones. Solo van en inglés los nombres que impone Claude Code.
 - Terminología: la de la edición en español de D&D 5.0 (CD, PG, CA, PX…) y los términos propios del glosario (`.taller/diseno/glosario.md`). Siempre **DJ**, **PJ** y **PNJ**; nunca "DM", "máster" ni "NPC".
 
 ## Mapa del taller

@@ -34,7 +34,6 @@ Cada entrada: **id**, qué es, dónde está el detalle y cuándo toca tratarla. 
 
 ## Workspace de Claude
 
-- **P20. Revisar lo creado sin revisión:** rules (`convenciones-markdown`, `notas-diseno`, `redaccion-aventura`, `reglas-5e`), skills (`iniciar-apartado`, `registrar-decision` y los esqueletos `disenar-escena`, `crear-pnj`, `revisar-coherencia`), agentes (`revisor-coherencia`, `dj-novato`) y `.claude/settings.json`. *Cuándo:* antes de usarlos por primera vez.
 - **P22. Verificaciones del workspace:** comprobar con `/memory` que se cargan `CLAUDE.md` y la premisa; que las rules con `paths:` solo se cargan al tocar sus ficheros; probar `/iniciar-apartado`; probar `revisor-coherencia` con los PE (debería detectar P02 y P03). *Cuándo:* al cerrar la configuración del workspace.
 - **P24. ¿Recoger en `CLAUDE.md` el principio "lo del proyecto va en el repo, no en la memoria personal de Claude"?** Venía del plan inicial y no está en ningún sitio. *Cuándo:* junto con P25.
 - **P25. Sacar "Cómo conversamos" y la skill `/foco` al nivel de usuario** (`~/.claude/CLAUDE.md` y `~/.claude/skills/`) para tenerlos en todos los proyectos. Pensar cómo tener copia en la nube de `~/.claude/`. *Cuándo:* cuando el usuario decida cómo configurar su entorno local.

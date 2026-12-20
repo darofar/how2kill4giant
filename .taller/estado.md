@@ -1,37 +1,26 @@
 # Estado
 
-**Actualizado:** 2026-12-20
+**Actualizado:** 2026-12-21
 
 ## Ahora
 
-Cerrando la configuración del workspace de Claude: verificarlo y revisar lo creado sin revisión. Después, revisar la premisa y el glosario antes de migrar el diseño.
+Workspace de Claude casi cerrado: rules, skills, agentes y `settings.json` revisados y commiteados (P20). Faltan las pruebas (P22b) y decidir si se versiona el resto del andamiaje (P27). Después, premisa y glosario (P17) en sesión aparte.
 
 ## Agenda
 
 1. ✅ P22a. Verificar la carga del contexto (`/memory`, rules con `paths:`).
-2. P20. Revisar rules, skills (incluida `foco`), agentes y `.claude/settings.json` creados sin revisión. *En modo foco.*
-   - ✅ 20.1 `convenciones-markdown`
-   - ✅ 20.2 `notas-diseno`
-   - ✅ 20.3 `redaccion-aventura` (antes `redaccion-mesa`)
-   - ✅ 20.4 `reglas-5e`
-   - ✅ 20.5 `settings.json`
-   - ✅ 20.6 skill `iniciar-apartado`
-   - ✅ 20.7 skill `registrar-decision`
-   - ✅ 20.8 skills `disenar-escena` y `crear-pnj`
-   - ✅ 20.9 agentes `revisor-coherencia` y `dj-novato`
-   - 20.10 skill `foco` ← siguiente
-   - ✅ 20.11 skill `revisar-coherencia` (cierra P21)
-   - ✅ 20.12 agente `consultor-reglas` (cierra P23)
-3. P22b. Probar `/iniciar-apartado` y el agente `revisor-coherencia` (ya con la skill `revisar-coherencia` completa).
+2. ✅ P20. Revisar rules, skills, agentes y `.claude/settings.json` creados sin revisión. Hecho en modo foco (20.1 a 20.12); cierra también P21 y P23.
+3. P22b. Probar `/iniciar-apartado` (en seco), el agente `revisor-coherencia` sobre los PE del archivo (debe detectar P02 y P03) y que el `deny` de `settings.json` impide editar `.taller/archivo/` (con un fichero de prueba).
 4. P17. Revisar con el usuario la premisa y el glosario. *En sesión aparte, tras commit y `/clear`.*
 
-P27 no entra por ahora: se valora al terminar P20.
+P27: pendiente de decidir si entra ahora. Claude propuso hacer primero P22b y después P27, para cerrar la sesión con todo versionado antes de P17; el usuario aún no lo ha confirmado.
 
 ## Siguiente paso
 
-P20: revisar la skill `foco` (20.10).
+Confirmar el orden P22b → P27 y empezar por P22b. El modo foco se apagó al terminar la sesión; si el usuario lo quiere, lo vuelve a activar con `/foco`.
 
 ## Desvíos del plan
 
 - El commit del scaffolding se deshizo y el historial se rehízo. Desde entonces solo se commitea lo que el usuario ha revisado.
 - Se editaron tres ficheros de `.taller/archivo/` (de solo lectura) a petición expresa del usuario, para limpiar menciones.
+- Se reescribió el historial de git para quitar la firma `Co-Authored-By` de Claude de todos los commits, y se hizo push forzado, a petición expresa del usuario. Desde entonces los commits no llevan firma (regla en `CLAUDE.md`).

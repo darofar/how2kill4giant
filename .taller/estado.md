@@ -15,13 +15,13 @@ Configurando el workspace de Claude: `CLAUDE.md`, agendas y forma de trabajar. T
 5. ✅ Limpiar las referencias.
 6. ✅ Modo foco.
 7. ✅ Respuestas del usuario (4 PJ, quién redacta, commits).
-8. Revisar los nombres provisionales del diseño antiguo (P14).
 9. ✅ Agenda corta y agenda larga (`estado.md`, `pendientes.md` y la skill `agenda`).
 
 ## Siguiente paso
 
-Solo queda el tema 8, que espera al material. Abrir frentes nuevos desde `pendientes.md` con la skill `agenda`; candidato natural: revisar la premisa y el glosario (P17).
+Agenda corta cerrada. En la próxima sesión: primero verificar el workspace (P22) y después abrir frentes con la skill `agenda` (candidato: revisar la premisa y el glosario, P17).
 
 ## Desvíos del plan
 
 - El commit del scaffolding se deshizo y el historial se rehízo. Desde entonces solo se commitea lo que el usuario ha revisado.
+- Se editaron tres ficheros de `.taller/archivo/` (de solo lectura) a petición expresa del usuario, para limpiar menciones.

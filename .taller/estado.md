@@ -4,22 +4,24 @@
 
 ## Ahora
 
-Configurando el workspace de Claude: `CLAUDE.md`, agendas y forma de trabajar. Todavía no se ha empezado con el contenido de la aventura.
+Cerrando la configuración del workspace de Claude: verificarlo y revisar lo creado sin revisión. Después, revisar la premisa y el glosario antes de migrar el diseño.
 
 ## Agenda
 
-1. ✅ Tu papel.
-2. ✅ "Cómo conversamos" como skill reutilizable: se queda en el repo por ahora (P25).
-3. ✅ "Cómo trabajamos" como skill reutilizable: se queda en el repo por ahora (P26).
-4. ✅ Terminología (glosario en tres secciones, regla de no colisión; el nombre de PE se decide en P01).
-5. ✅ Limpiar las referencias.
-6. ✅ Modo foco.
-7. ✅ Respuestas del usuario (4 PJ, quién redacta, commits).
-9. ✅ Agenda corta y agenda larga (`estado.md`, `pendientes.md` y la skill `agenda`).
+1. ✅ P22a. Verificar la carga del contexto (`/memory`, rules con `paths:`).
+2. P20. Revisar rules, skills (incluida `foco`), agentes y `.claude/settings.json` creados sin revisión. *En modo foco.*
+   - ✅ 20.1 `convenciones-markdown`
+   - ✅ 20.2 `notas-diseno`
+   - ✅ 20.3 `redaccion-aventura` (antes `redaccion-mesa`)
+   - ✅ 20.4 `reglas-5e`
+3. P22b. Probar `/iniciar-apartado` y el agente `revisor-coherencia` (directamente, sin la skill: P21 sigue en la agenda larga).
+4. P17. Revisar con el usuario la premisa y el glosario. *En sesión aparte, tras commit y `/clear`.*
+
+P27 no entra por ahora: se valora al terminar P20.
 
 ## Siguiente paso
 
-Agenda corta cerrada. En la próxima sesión: primero verificar el workspace (P22) y después abrir frentes con la skill `agenda` (candidato: revisar la premisa y el glosario, P17).
+P20, rule a rule: revisar `reglas-5e` (20.4).
 
 ## Desvíos del plan
 

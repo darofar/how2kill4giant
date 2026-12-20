@@ -34,7 +34,7 @@ Cada entrada: **id**, qué es, dónde está el detalle y cuándo toca tratarla. 
 
 ## Workspace de Claude
 
-- **P20. Revisar lo creado sin revisión:** rules (`convenciones-markdown`, `notas-diseno`, `redaccion-mesa`, `reglas-5e`), skills (`iniciar-apartado`, `registrar-decision` y los esqueletos `disenar-escena`, `crear-pnj`, `revisar-coherencia`), agentes (`revisor-coherencia`, `dj-novato`) y `.claude/settings.json`. *Cuándo:* antes de usarlos por primera vez.
+- **P20. Revisar lo creado sin revisión:** rules (`convenciones-markdown`, `notas-diseno`, `redaccion-aventura`, `reglas-5e`), skills (`iniciar-apartado`, `registrar-decision` y los esqueletos `disenar-escena`, `crear-pnj`, `revisar-coherencia`), agentes (`revisor-coherencia`, `dj-novato`) y `.claude/settings.json`. *Cuándo:* antes de usarlos por primera vez.
 - **P21. Completar la skill `revisar-coherencia`.** *Cuándo:* antes de la primera revisión de coherencia.
 - **P22. Verificaciones del workspace:** comprobar con `/memory` que se cargan `CLAUDE.md` y la premisa; que las rules con `paths:` solo se cargan al tocar sus ficheros; probar `/iniciar-apartado`; probar `revisor-coherencia` con los PE (debería detectar P02 y P03). *Cuándo:* al cerrar la configuración del workspace.
 - **P23. Experto en reglas de 5.0.** Rol aparcado; probablemente un agente. *Cuándo:* al revisar los agentes (P20) o al diseñar los encuentros.

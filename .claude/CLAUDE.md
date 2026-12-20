@@ -41,7 +41,7 @@ Lo que más vale de ti:
 
 - Todo en español: conversación, aventura, diseño, reglas y skills.
 - Nombres de carpetas y ficheros en español, en minúsculas, sin tildes ni ñ. Solo van en inglés los nombres que impone Claude Code.
-- Términos fijos: **DJ** (Director de Juego), **PJ**, **PNJ**, **CD**, **PE** (Puntos de Esfuerzo), tirada, ventaja, desventaja, y las habilidades con su nombre en español (Persuasión, Perspicacia…). Nunca "DM", "máster" ni "NPC".
+- Terminología: la de la edición en español de D&D 5.0 (CD, PG, CA, PX…) y los términos propios del glosario (`.taller/diseno/glosario.md`). Siempre **DJ**, **PJ** y **PNJ**; nunca "DM", "máster" ni "NPC".
 
 ## Mapa del taller
 

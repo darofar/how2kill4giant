@@ -6,7 +6,7 @@ Cada entrada: **id**, qué es, dónde está el detalle y cuándo toca tratarla. 
 
 ## Mecánicas
 
-- **P01. Sistema de PE duplicado.** Está en `archivo/fase01-estructura-global.md` §1.4 y en `archivo/fase02-details.md` §2.3, con diferencias (la reserva de los PJ es "pendiente" en una y 6 PE en la otra). *Cuándo:* al migrar las mecánicas.
+- **P01. Sistema de PE duplicado.** Está en `archivo/fase01-estructura-global.md` §1.4 y en `archivo/fase02-details.md` §2.3, con diferencias (la reserva de los PJ es "pendiente" en una y 6 PE en la otra). Al migrarlo, decidir un nombre que no choque con la experiencia. *Cuándo:* al migrar las mecánicas.
 - **P02. Catálogo de acciones mal sumado.** `fase01` dice 10 PE para todas las acciones distintas. Con coste fijo y sin contar dos veces La Arboleda salen **32 PE** (los costes variables, Matagigantes y druida, excluidos). *Cuándo:* al migrar las mecánicas.
 - **P03. Combinación de tres estrategias mal sumada.** `fase02` §2.3 da 28 PE para Luchar + Pagar + Huir; salen **32**. Las demás combinaciones cuadran (L+P 21, L+H 21, P+H 28). *Cuándo:* al migrar las mecánicas.
 - **P04. Happy path sin cerrar.** En `fase02` §2.3, el Matagigantes aporta "1 PE por participante" con 4 participantes, pero el ejemplo da 5 PE. *Cuándo:* al migrar las mecánicas.
@@ -38,3 +38,4 @@ Cada entrada: **id**, qué es, dónde está el detalle y cuándo toca tratarla. 
 - **P21. Completar la skill `revisar-coherencia`.** *Cuándo:* antes de la primera revisión de coherencia.
 - **P22. Verificaciones del workspace:** comprobar con `/memory` que se cargan `CLAUDE.md` y la premisa; que las rules con `paths:` solo se cargan al tocar sus ficheros; probar `/iniciar-apartado`; probar `revisor-coherencia` con los PE (debería detectar P02 y P03). *Cuándo:* al cerrar la configuración del workspace.
 - **P23. Experto en reglas de 5.0.** Rol aparcado; probablemente un agente. *Cuándo:* al revisar los agentes (P20) o al diseñar los encuentros.
+- **P24. ¿Recoger en `CLAUDE.md` el principio "lo del proyecto va en el repo, no en la memoria personal de Claude"?** Venía del plan inicial y no está en ningún sitio. *Cuándo:* al revisar `CLAUDE.md` o las skills reutilizables (temas 2 y 3).

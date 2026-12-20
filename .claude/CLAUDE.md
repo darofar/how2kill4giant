@@ -51,6 +51,6 @@ Lo que más vale de ti:
 - `.taller/decisiones.md`: registro de decisiones; no se reescribe, se añade.
 - `.taller/diseno/`: fuente de verdad del diseño (premisa, glosario, cronología, mundo, personajes, mecánicas). Si el manuscrito lo contradice, se corrige el manuscrito o se registra una decisión.
 - `.taller/apartados/`: una ficha por apartado, con objetivo y criterios de finalización.
-- `.taller/archivo/`: diseño del trabajo previo. **Solo lectura**; no es canon, pero sirve como fuente.
+- `.taller/archivo/`: diseño del trabajo previo, local y **no versionado**. **Solo lectura**; no es canon, pero sirve como fuente.
 - `.taller/herramientas/`: scripts Python, cuando existan.
 - `.referencias/`: material de consulta local, **no versionado**:  @../.referencias/instrucciones.md

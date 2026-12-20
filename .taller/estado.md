@@ -14,6 +14,12 @@ Cerrando la configuración del workspace de Claude: verificarlo y revisar lo cre
    - ✅ 20.2 `notas-diseno`
    - ✅ 20.3 `redaccion-aventura` (antes `redaccion-mesa`)
    - ✅ 20.4 `reglas-5e`
+   - ✅ 20.5 `settings.json`
+   - ✅ 20.6 skill `iniciar-apartado`
+   - ✅ 20.7 skill `registrar-decision`
+   - ✅ 20.8 skills `disenar-escena` y `crear-pnj`
+   - 20.9 agentes `revisor-coherencia` y `dj-novato` ← siguiente
+   - 20.10 skill `foco`
 3. P22b. Probar `/iniciar-apartado` y el agente `revisor-coherencia` (directamente, sin la skill: P21 sigue en la agenda larga).
 4. P17. Revisar con el usuario la premisa y el glosario. *En sesión aparte, tras commit y `/clear`.*
 
@@ -21,7 +27,7 @@ P27 no entra por ahora: se valora al terminar P20.
 
 ## Siguiente paso
 
-P20, rule a rule: revisar `reglas-5e` (20.4).
+P20: revisar los agentes `revisor-coherencia` y `dj-novato` (20.9).
 
 ## Desvíos del plan
 

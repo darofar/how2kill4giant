@@ -1,0 +1,12 @@
+# Artefactos de Windows al descargar ficheros
+*:Zone.Identifier
+
+# Salidas de compilación (PDF y LaTeX, cuando lleguen a la fase de maquetación)
+build/
+*.pdf
+
+# Configuración local de Claude Code: preferencias personales, no se comparte
+.claude/settings.local.json
+
+# Material de consulta local, no se versiona
+.referencias/
